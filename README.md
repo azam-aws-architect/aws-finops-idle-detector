@@ -1,0 +1,1 @@
+# aws-finops-idle-detector

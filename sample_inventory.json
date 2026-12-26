@@ -1,1 +1,6 @@
-
+{
+  "ebs_volumes": [{"volume_id": "vol-0123456789abcdef0", "state": "available"}],
+  "nat_gateways": [{"nat_gateway_id": "nat-0123456789abcdef0", "state": "available", "bytes_out_30d": 0}],
+  "elastic_ips": [{"allocation_id": "eipalloc-0123456789abcdef0", "association_id": null}],
+  "log_groups": [{"name": "/aws/lambda/app-123456789012", "retention_days": null}]
+}
